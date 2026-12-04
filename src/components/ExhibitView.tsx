@@ -6,7 +6,6 @@ import { exhibits, exhibitsOfHall, getExhibit, hallOf, isFuture } from '@/data/m
 import { ExhibitCard } from './ExhibitCard'
 import { Icon } from './Icon'
 import { Media } from './Media'
-import { askGuide } from './DalilGuide'
 
 export function ExhibitView({ slug }: { slug: string }) {
   const { t, tr } = useLocale()
@@ -62,10 +61,6 @@ export function ExhibitView({ slug }: { slug: string }) {
               <Icon name="cube" size={18} />
               {t.exhibit.view3d}
             </a>
-            <button className="btn ghost" onClick={() => askGuide(e.slug)}>
-              <Icon name="guide" size={18} />
-              {t.guide.ask}
-            </button>
           </div>
         </div>
       </div>

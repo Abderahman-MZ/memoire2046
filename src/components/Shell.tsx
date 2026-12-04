@@ -9,7 +9,6 @@ import { useTheme } from '@/lib/theme'
 import { exhibits, hallOf, halls, isFuture } from '@/data/museum'
 import { Icon } from './Icon'
 import { Media } from './Media'
-import { DalilGuide } from './DalilGuide'
 
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
 
@@ -586,7 +585,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
       </footer>
 
       <SearchOverlay open={search} onClose={() => setSearch(false)} />
-      <DalilGuide />
     </>
   )
 }
