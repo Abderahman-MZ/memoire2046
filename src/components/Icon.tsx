@@ -6,6 +6,7 @@ import {
   ChevronRight,
   ChevronUp,
   CircleHelp,
+  Compass,
   ExternalLink,
   Globe,
   LayoutGrid,
@@ -23,6 +24,7 @@ import {
 
 const ICONS: Record<string, LucideIcon> = {
   search: Search,
+  guide: Compass,
   sound: Volume2,
   mute: VolumeX,
   menu: Menu,

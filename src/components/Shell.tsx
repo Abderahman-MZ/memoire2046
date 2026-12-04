@@ -6,6 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { LOCALES, useLocale } from '@/lib/i18n'
 import { exhibits, hallOf } from '@/data/museum'
 import { Icon } from './Icon'
+import { DalilGuide } from './DalilGuide'
 
 const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 
@@ -366,6 +367,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
       </footer>
 
       <SearchOverlay open={search} onClose={() => setSearch(false)} />
+      <DalilGuide />
     </>
   )
 }

@@ -103,6 +103,15 @@ const fr = {
     stabilize: 'Stabiliser le souvenir',
     nearest: 'Les œuvres les plus proches de cette année',
   },
+  guide: {
+    open: 'Guide',
+    title: 'Guide hors ligne',
+    ask: 'Demander au guide',
+    close: 'Fermer le guide',
+    loading: 'Chargement du guide…',
+    error: 'Le guide n’a pas pu se charger. Vérifiez la connexion pour la première visite.',
+    retry: 'Réessayer',
+  },
   a11y: { label: 'Accessibilité', contrast: 'Contraste élevé', large: 'Texte agrandi', calm: 'Réduire les animations' },
   tours: {
     title: 'Parcours',
@@ -232,6 +241,15 @@ const en: Messages = {
     stabilize: 'Stabilise the memory',
     nearest: 'Works closest to this year',
   },
+  guide: {
+    open: 'Guide',
+    title: 'Offline guide',
+    ask: 'Ask the guide',
+    close: 'Close the guide',
+    loading: 'Loading the guide…',
+    error: 'The guide could not load. The first visit needs a connection.',
+    retry: 'Try again',
+  },
   a11y: { label: 'Accessibility', contrast: 'High contrast', large: 'Larger text', calm: 'Reduce motion' },
   tours: {
     title: 'Routes',
@@ -358,6 +376,15 @@ const ar: Messages = {
     fading: 'ذكرى غير مستقرة…',
     stabilize: 'ثبّت الذكرى',
     nearest: 'أقرب الأعمال إلى هذه السنة',
+  },
+  guide: {
+    open: 'المرشد',
+    title: 'المرشد دون اتصال',
+    ask: 'اسأل المرشد',
+    close: 'إغلاق المرشد',
+    loading: 'جارٍ تحميل المرشد…',
+    error: 'تعذّر تحميل المرشد. تحتاج الزيارة الأولى إلى اتصال.',
+    retry: 'إعادة المحاولة',
   },
   a11y: { label: 'إمكانية الوصول', contrast: 'تباين عالٍ', large: 'نص أكبر', calm: 'تقليل الحركة' },
   tours: {
