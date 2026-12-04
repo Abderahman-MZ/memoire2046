@@ -1,20 +1,27 @@
 import {
   ArrowRight,
   Box,
+  Check,
+  CornerDownLeft,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
   ChevronUp,
   CircleHelp,
+  Compass,
   ExternalLink,
   Globe,
   LayoutGrid,
   List,
+  Map as MapIcon,
   Maximize,
   Menu,
+  Moon,
+  Music,
   Pause,
   Play,
   Search,
+  Sun,
   Volume2,
   VolumeX,
   X,
@@ -23,6 +30,7 @@ import {
 
 const ICONS: Record<string, LucideIcon> = {
   search: Search,
+  guide: Compass,
   sound: Volume2,
   mute: VolumeX,
   menu: Menu,
@@ -42,6 +50,12 @@ const ICONS: Record<string, LucideIcon> = {
   up: ChevronUp,
   down: ChevronDown,
   globe: Globe,
+  sun: Sun,
+  moon: Moon,
+  check: Check,
+  enter: CornerDownLeft,
+  map: MapIcon,
+  music: Music,
 }
 
 export type IconName = keyof typeof ICONS

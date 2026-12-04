@@ -78,7 +78,21 @@ export function Explore() {
           </div>
           <label className="search-field">
             <Icon name="search" size={17} />
-            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.explore.searchPh} />
+            <input
+              type="search"
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              onKeyDown={(e) => e.key === 'Escape' && q && (e.stopPropagation(), setQ(''))}
+              placeholder={t.explore.searchPh}
+              aria-label={t.explore.searchPh}
+              autoComplete="off"
+              spellCheck={false}
+            />
+            {q && (
+              <button type="button" className="icon-btn sm" onClick={() => setQ('')} aria-label={t.search.clear}>
+                <Icon name="close" size={14} />
+              </button>
+            )}
           </label>
           <span className="count mono">{fmt(t.explore.count, { n: list.length })}</span>
         </div>

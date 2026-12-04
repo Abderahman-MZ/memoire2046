@@ -12,7 +12,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const e = getExhibit(slug)
-  return { title: e ? `${e.title.fr} — Mémoire 2046` : 'Mémoire 2046', description: e?.summary.fr }
+  return { title: e ? e.title.fr : undefined, description: e?.summary.fr }
 }
 
 export default async function Page({ params }: Props) {

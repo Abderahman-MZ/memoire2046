@@ -2,11 +2,12 @@
 
 import Link from 'next/link'
 import { Fragment, type CSSProperties } from 'react'
-import { fmt, useLocale } from '@/lib/i18n'
+import { useLocale } from '@/lib/i18n'
 import { byYear, exhibits, exhibitsOfHall, getExhibit, halls, NOW } from '@/data/museum'
 import { Media } from './Media'
 import { Reveal } from './Reveal'
 import { Icon } from './Icon'
+import { CountUp } from './CountUp'
 
 const MOSAIC = ['webb-first-light', 'crispr-scissors', 'canopy-grid', 'alphafold']
 
@@ -27,28 +28,54 @@ export function Home() {
           fetchPriority="high"
           decoding="async"
         />
-        <span className="hero-orb a" />
-        <span className="hero-orb b" />
+        <span className="hero-orb a" aria-hidden="true" />
+        <span className="hero-orb b" aria-hidden="true" />
         <div className="wrap hero-in">
-          <p className="eyebrow">
-            <span className="dot" />
-            {t.hero.eyebrow}
-          </p>
+          <div className="hero-grid">
+            <figure className="portrait">
+              <div className="portrait-frame">
+                <img
+                  src="/images/hilbert/hilbert-1912.webp"
+                  alt={t.hero.portrait}
+                  width={437}
+                  height={592}
+                  fetchPriority="high"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>
+                <span className="mono">{t.hero.portraitCap}</span>
+              </figcaption>
+            </figure>
 
-          <h1 className="quote">
-            {t.hero.quote.map((line, i) => (
-              <span key={i} className={`q-line${i === 1 ? ' em' : ''}`}>
-                <span style={{ '--i': i } as CSSProperties}>{line}</span>
+            <figure className="hq">
+              <span className="hq-mark" aria-hidden="true">
+                “
               </span>
-            ))}
-          </h1>
-
-          <p className="attrib">
-            <b>{t.hero.author}</b>
-            <span className="sep" />
-            <span className="mono">{t.hero.context}</span>
-            <em>{t.hero.original}</em>
-          </p>
+              <blockquote>
+                <h1>
+                  {t.hero.quote.map((line, i) => (
+                    <span key={i} className={i === 1 ? 'em' : undefined}>
+                      {line}
+                    </span>
+                  ))}
+                </h1>
+              </blockquote>
+              <figcaption className="hq-cap">
+                <b>{t.hero.author}</b>
+                <span>
+                  {t.hero.role} · <span className="mono">{t.hero.year}</span>
+                </span>
+              </figcaption>
+              <p className="hq-orig">
+                <span className="tag mono" aria-hidden="true">
+                  DE
+                </span>
+                <q lang="de" dir="ltr">{t.hero.original}</q>
+              </p>
+              <p className="hq-note">{t.hero.note}</p>
+            </figure>
+          </div>
 
           <p className="lead hero-lead">
             {t.hero.lead.replace('{n}', String(exhibits.length))}
@@ -67,7 +94,9 @@ export function Home() {
 
           <dl className="stats">
             <div>
-              <dt className="mono">{exhibits.length}</dt>
+              <dt className="mono">
+                <CountUp to={exhibits.length} />
+              </dt>
               <dd>{t.hero.stats.works}</dd>
             </div>
             <div>
@@ -75,41 +104,13 @@ export function Home() {
               <dd>{t.hero.stats.halls}</dd>
             </div>
             <div>
-              <dt className="mono">40</dt>
+              <dt className="mono">
+                <CountUp to={40} duration={1400} />
+              </dt>
               <dd>{t.hero.stats.years}</dd>
             </div>
           </dl>
         </div>
-      </section>
-
-      {/* ───────── Hilbert */}
-      <section className="section wrap">
-        <Reveal>
-          <div className="hilbert">
-            <figure className="hilbert-fig">
-              <img
-                src="/images/hilbert/hilbert-1912.webp"
-                alt={t.hero.author}
-                loading="lazy"
-                decoding="async"
-              />
-            </figure>
-
-            <div className="hilbert-body">
-              <p className="kicker mono">{t.hilbert.kicker}</p>
-              <h2>{t.hilbert.title}</h2>
-
-              <blockquote className="hilbert-quote">
-                {t.hero.quote.map((l, i) => (
-                  <span key={i}>{l}</span>
-                ))}
-              </blockquote>
-
-              <p className="prose">{t.hilbert.text}</p>
-              <small className="hilbert-cap mono">{t.hilbert.caption}</small>
-            </div>
-          </div>
-        </Reveal>
       </section>
 
       {/* ───────── Deux façons de visiter */}
