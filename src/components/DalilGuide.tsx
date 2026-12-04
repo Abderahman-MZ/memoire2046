@@ -16,6 +16,7 @@
 import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useLocale } from '@/lib/i18n'
+import { useTheme } from '@/lib/theme'
 import { getExhibit, halls } from '@/data/museum'
 import { Icon } from './Icon'
 
@@ -74,6 +75,7 @@ function roomOf(pathname: string): string | null {
 
 export function DalilGuide() {
   const { t, locale, tr } = useLocale()
+  const { theme } = useTheme()
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
   const [mounted, setMounted] = useState(false)
@@ -210,7 +212,7 @@ export function DalilGuide() {
                 el.current = node as DalilElement | null
               }}
               className="dl-el"
-              theme="dark"
+              theme={theme === 'dark' ? 'dark' : undefined}
               heading-level="2"
               lang={locale}
               room={room ?? undefined}

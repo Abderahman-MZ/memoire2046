@@ -56,8 +56,9 @@ Visitors can explore the content in two ways:
 - **Timeline** from 2006 to 2046, plus an interactive **Time Machine** slider where future memories fade until you stabilise them
 - **Six thematic routes** (e.g. "Listening to the Universe", "Africa Invents")
 - **Trilingual interface**: French, English and Arabic, with full right-to-left support
-- **Global search** (`Ctrl/⌘ + K` or `/`)
-- **Ambient soundscape** generated with the Web Audio API (no audio files)
+- **Global search** (`Ctrl/⌘ + K` or `/`) with thumbnails, highlighted matches, room shortcuts and full-screen mode on phones
+- **Ambient music** composed live with the Web Audio API: slow pad chords, soft bells and a stone-hall reverb (no audio files, works offline)
+- **Dark and light themes** with a one-click animated toggle, saved per visitor and applied before first paint
 - **Accessibility panel**: high contrast, larger text, reduced motion
 - **Generative fallback artwork** when an image is missing or fails to load
 - **Image credits** (author, licence, source) shown on every exhibit that has a Wikimedia image
@@ -168,9 +169,12 @@ NEXT_PUBLIC_SITE_URL=https://your-domain.example
 | Drag | Look around |
 | Mouse wheel | Move forward / backward |
 | Click on an artwork | Walk up to it and open its card |
+| Double-click / double-tap the floor | Walk to that spot |
+| `1` – `8` | Go to a room |
+| `M` | Show or hide the museum map (click a room or a dot to go there) |
 | Counter button | Open the list of rooms and works |
 | Play button | Start the automatic tour |
-| On-screen arrows (mobile) | Move forward / backward |
+| Joystick (touch screens) | Walk in any direction |
 | `Esc` | Close panels |
 
 Deep link to a specific work: `/3d?s=<exhibit-slug>`

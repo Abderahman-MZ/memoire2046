@@ -1,6 +1,8 @@
 import {
   ArrowRight,
   Box,
+  Check,
+  CornerDownLeft,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
@@ -11,11 +13,15 @@ import {
   Globe,
   LayoutGrid,
   List,
+  Map as MapIcon,
   Maximize,
   Menu,
+  Moon,
+  Music,
   Pause,
   Play,
   Search,
+  Sun,
   Volume2,
   VolumeX,
   X,
@@ -44,6 +50,12 @@ const ICONS: Record<string, LucideIcon> = {
   up: ChevronUp,
   down: ChevronDown,
   globe: Globe,
+  sun: Sun,
+  moon: Moon,
+  check: Check,
+  enter: CornerDownLeft,
+  map: MapIcon,
+  music: Music,
 }
 
 export type IconName = keyof typeof ICONS

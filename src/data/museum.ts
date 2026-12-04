@@ -29,7 +29,7 @@ export const halls: Hall[] = [
   {
     slug: 'living-planet',
     num: '01',
-    accent: '#52c59a',
+    accent: '#57ba95',
     image: '/images/halls/01-living-planet.webp',
     name: L('Planète vivante', 'Living Planet', 'الكوكب الحي'),
     tagline: L(
@@ -41,7 +41,7 @@ export const halls: Hall[] = [
   {
     slug: 'human-frontier',
     num: '02',
-    accent: '#ef7f6a',
+    accent: '#e3816f',
     image: '/images/halls/02-human-frontier.webp',
     name: L('Santé & vivant', 'Health & Life', 'الصحة والحياة'),
     tagline: L(
@@ -53,7 +53,7 @@ export const halls: Hall[] = [
   {
     slug: 'intelligence',
     num: '03',
-    accent: '#6b97f5',
+    accent: '#7097e9',
     image: '/images/halls/03-intelligence.webp',
     name: L('Savoir & calcul', 'Knowledge & Computation', 'المعرفة والحوسبة'),
     tagline: L(
@@ -65,7 +65,7 @@ export const halls: Hall[] = [
   {
     slug: 'cosmos',
     num: '04',
-    accent: '#b891f2',
+    accent: '#b592e9',
     image: '/images/halls/04-cosmos.webp',
     name: L('Cosmos', 'Cosmos', 'الكون'),
     tagline: L(
@@ -77,7 +77,7 @@ export const halls: Hall[] = [
   {
     slug: 'civilization',
     num: '05',
-    accent: '#e7b45a',
+    accent: '#dbae60',
     image: '/images/halls/05-civilization.webp',
     name: L('Villes & communs', 'Cities & Commons', 'المدن والمشتركات'),
     tagline: L(
@@ -89,7 +89,7 @@ export const halls: Hall[] = [
   {
     slug: 'humanity',
     num: '06',
-    accent: '#5fd0d6',
+    accent: '#64c6cb',
     image: '/images/halls/06-humanity.webp',
     name: L('Humanité', 'Humanity', 'الإنسانية'),
     tagline: L(
@@ -101,7 +101,7 @@ export const halls: Hall[] = [
   {
     slug: 'matter-energy',
     num: '07',
-    accent: '#f2a14b',
+    accent: '#e49d53',
     image: '/images/halls/07-matter-energy.webp',
     name: L('Matière & énergie', 'Matter & Energy', 'المادة والطاقة'),
     tagline: L(
@@ -113,7 +113,7 @@ export const halls: Hall[] = [
   {
     slug: 'curiosities',
     num: '08',
-    accent: '#e873b5',
+    accent: '#dd77b1',
     image: '/images/halls/08-curiosities.webp',
     name: L('Cabinet de curiosités', 'Cabinet of Curiosities', 'خزانة الطرائف'),
     tagline: L(
